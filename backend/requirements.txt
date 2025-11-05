@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+librosa
+soundfile
+numpy
+pydub
+spleeter>=2.0
+tensorflow==2.12.0
+scipy
+requests
+python-dotenv
